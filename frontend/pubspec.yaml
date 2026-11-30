@@ -1,0 +1,20 @@
+name: earthquake_analyser
+description: Interfaz para la app del grupo 7
+publish_to: 'none'
+version: 0.9.0
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  file_picker: ^8.0.6
+  path: ^1.9.0
+  cupertino_icons: ^1.0.8
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.1
+  csv: ^6.0.0
+
+flutter:
+  uses-material-design: true
